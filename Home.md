@@ -1,4 +1,1 @@
-This wiki is all about the HARDWARE used in GHOUST clients
-
-TODO:
-Provide Links for all parts / distributors.
+All Documentation is found in the [DOKU WIKI](https://github.com/Ghoust-game/docs/wiki)
